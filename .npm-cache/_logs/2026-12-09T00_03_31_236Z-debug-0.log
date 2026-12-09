@@ -1,0 +1,217 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.11.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Brayan\OneDrive\Escritorio\Proyect3D\mavi-web\.npmrc
+5 silly config load:file:C:\Users\Brayan\.npmrc
+6 silly config load:file:C:\Users\Brayan\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install fake-indexeddb linkedom
+8 verbose argv "install" "--save-dev" "fake-indexeddb" "linkedom" "--cache" "..\\.npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:C:\Users\Brayan\OneDrive\Escritorio\Proyect3D\.npm-cache\_logs\2026-12-09T00_03_31_236Z-
+10 verbose logfile C:\Users\Brayan\OneDrive\Escritorio\Proyect3D\.npm-cache\_logs\2026-12-09T00_03_31_236Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest fake-indexeddb@*
+15 silly packumentCache full:https://registry.npmjs.org/fake-indexeddb cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/fake-indexeddb 685ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/fake-indexeddb set size:undefined disposed:false
+18 silly fetch manifest linkedom@*
+19 silly packumentCache full:https://registry.npmjs.org/linkedom cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/linkedom 523ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/linkedom set size:undefined disposed:false
+22 silly fetch manifest canvas@>= 2
+23 silly packumentCache full:https://registry.npmjs.org/canvas cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/canvas 185ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/canvas set size:undefined disposed:false
+26 silly placeDep ROOT fake-indexeddb@6.2.9 OK for: mavi-web@1.0.0 want: *
+27 silly placeDep ROOT linkedom@0.18.15 OK for: mavi-web@1.0.0 want: *
+28 silly fetch manifest uhyphen@^0.2.0
+29 silly packumentCache full:https://registry.npmjs.org/uhyphen cache-miss
+30 silly fetch manifest cssomnom@^0.1.11
+31 silly packumentCache full:https://registry.npmjs.org/cssomnom cache-miss
+32 silly fetch manifest css-select@^7.0.0
+33 silly packumentCache full:https://registry.npmjs.org/css-select cache-miss
+34 silly fetch manifest htmlparser2@^10.1.0
+35 silly packumentCache full:https://registry.npmjs.org/htmlparser2 cache-miss
+36 silly fetch manifest html-escaper@^3.0.3
+37 silly packumentCache full:https://registry.npmjs.org/html-escaper cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/uhyphen 224ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/uhyphen set size:undefined disposed:false
+40 http fetch GET 200 https://registry.npmjs.org/css-select 339ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/css-select set size:undefined disposed:false
+42 http fetch GET 200 https://registry.npmjs.org/htmlparser2 470ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/htmlparser2 set size:undefined disposed:false
+44 http fetch GET 200 https://registry.npmjs.org/cssomnom 664ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/cssomnom set size:undefined disposed:false
+46 http fetch GET 200 https://registry.npmjs.org/html-escaper 752ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/html-escaper set size:undefined disposed:false
+48 silly placeDep ROOT css-select@7.0.0 OK for: linkedom@0.18.15 want: ^7.0.0
+49 silly placeDep ROOT cssomnom@0.1.12 OK for: linkedom@0.18.15 want: ^0.1.11
+50 silly placeDep ROOT html-escaper@3.0.3 OK for: linkedom@0.18.15 want: ^3.0.3
+51 silly placeDep ROOT htmlparser2@10.1.0 OK for: linkedom@0.18.15 want: ^10.1.0
+52 silly placeDep ROOT uhyphen@0.2.0 OK for: linkedom@0.18.15 want: ^0.2.0
+53 silly fetch manifest boolbase@^2.0.0
+54 silly packumentCache full:https://registry.npmjs.org/boolbase cache-miss
+55 silly fetch manifest css-what@^8.0.0
+56 silly packumentCache full:https://registry.npmjs.org/css-what cache-miss
+57 silly fetch manifest domhandler@^6.0.1
+58 silly packumentCache full:https://registry.npmjs.org/domhandler cache-miss
+59 silly fetch manifest domutils@^4.0.2
+60 silly packumentCache full:https://registry.npmjs.org/domutils cache-miss
+61 silly fetch manifest nth-check@^3.0.1
+62 silly packumentCache full:https://registry.npmjs.org/nth-check cache-miss
+63 silly fetch manifest domutils@^3.2.2
+64 silly packumentCache full:https://registry.npmjs.org/domutils cache-miss
+65 silly fetch manifest entities@^7.0.1
+66 silly packumentCache full:https://registry.npmjs.org/entities cache-miss
+67 silly fetch manifest domhandler@^5.0.3
+68 silly packumentCache full:https://registry.npmjs.org/domhandler cache-miss
+69 silly fetch manifest domelementtype@^2.3.0
+70 silly packumentCache full:https://registry.npmjs.org/domelementtype cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/nth-check 84ms (cache miss)
+72 silly packumentCache full:https://registry.npmjs.org/nth-check set size:undefined disposed:false
+73 http fetch GET 200 https://registry.npmjs.org/boolbase 149ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/boolbase set size:undefined disposed:false
+75 http fetch GET 200 https://registry.npmjs.org/domutils 352ms (cache miss)
+76 silly packumentCache full:https://registry.npmjs.org/domutils set size:undefined disposed:false
+77 http fetch GET 200 https://registry.npmjs.org/domhandler 455ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/domhandler set size:undefined disposed:false
+79 http fetch GET 200 https://registry.npmjs.org/domutils 520ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/domutils set size:undefined disposed:false
+81 http fetch GET 200 https://registry.npmjs.org/css-what 529ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/css-what set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/entities 538ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/entities set size:undefined disposed:false
+85 http fetch GET 200 https://registry.npmjs.org/domelementtype 701ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/domelementtype set size:undefined disposed:false
+87 http fetch GET 200 https://registry.npmjs.org/domhandler 1134ms (cache miss)
+88 silly packumentCache full:https://registry.npmjs.org/domhandler set size:undefined disposed:false
+89 silly placeDep ROOT boolbase@2.0.0 OK for: css-select@7.0.0 want: ^2.0.0
+90 silly placeDep ROOT css-what@8.1.0 OK for: css-select@7.0.0 want: ^8.0.0
+91 silly placeDep ROOT domhandler@6.0.1 OK for: css-select@7.0.0 want: ^6.0.1
+92 silly placeDep ROOT domutils@4.1.2 OK for: css-select@7.0.0 want: ^4.0.2
+93 silly placeDep ROOT nth-check@3.0.1 OK for: css-select@7.0.0 want: ^3.0.1
+94 silly fetch manifest domelementtype@^3.0.0
+95 silly packumentCache full:https://registry.npmjs.org/domelementtype cache-miss
+96 silly fetch manifest dom-serializer@^3.2.0
+97 silly packumentCache full:https://registry.npmjs.org/dom-serializer cache-miss
+98 silly fetch manifest domelementtype@^3.0.0
+99 silly packumentCache full:https://registry.npmjs.org/domelementtype cache-miss
+100 http cache https://registry.npmjs.org/domelementtype 26ms (cache hit)
+101 silly packumentCache full:https://registry.npmjs.org/domelementtype set size:33363 disposed:false
+102 http cache https://registry.npmjs.org/domelementtype 27ms (cache hit)
+103 silly packumentCache full:https://registry.npmjs.org/domelementtype set size:33363 disposed:false
+104 silly packumentCache full:https://registry.npmjs.org/domelementtype dispose
+105 http fetch GET 200 https://registry.npmjs.org/dom-serializer 54ms (cache miss)
+106 silly packumentCache full:https://registry.npmjs.org/dom-serializer set size:undefined disposed:false
+107 silly placeDep ROOT domelementtype@3.0.0 OK for: domhandler@6.0.1 want: ^3.0.0
+108 silly placeDep ROOT dom-serializer@3.2.0 OK for: domutils@4.1.2 want: ^3.2.0
+109 silly fetch manifest entities@^9.0.0
+110 silly packumentCache full:https://registry.npmjs.org/entities cache-miss
+111 http cache https://registry.npmjs.org/entities 10ms (cache hit)
+112 silly packumentCache full:https://registry.npmjs.org/entities set size:110751 disposed:false
+113 silly placeDep ROOT entities@9.0.0 OK for: dom-serializer@3.2.0 want: ^9.0.0
+114 silly placeDep node_modules/htmlparser2 domelementtype@2.3.0 OK for: htmlparser2@10.1.0 want: ^2.3.0
+115 silly placeDep node_modules/htmlparser2 domhandler@5.0.3 OK for: htmlparser2@10.1.0 want: ^5.0.3
+116 silly placeDep node_modules/htmlparser2 domutils@3.2.2 OK for: htmlparser2@10.1.0 want: ^3.2.2
+117 silly placeDep node_modules/htmlparser2 entities@7.0.1 OK for: htmlparser2@10.1.0 want: ^7.0.1
+118 silly fetch manifest dom-serializer@^2.0.0
+119 silly packumentCache full:https://registry.npmjs.org/dom-serializer cache-miss
+120 http cache https://registry.npmjs.org/dom-serializer 9ms (cache hit)
+121 silly packumentCache full:https://registry.npmjs.org/dom-serializer set size:67080 disposed:false
+122 silly placeDep node_modules/htmlparser2 dom-serializer@2.0.0 OK for: domutils@3.2.2 want: ^2.0.0
+123 silly fetch manifest entities@^4.2.0
+124 silly packumentCache full:https://registry.npmjs.org/entities cache-hit
+125 silly placeDep node_modules/htmlparser2/node_modules/dom-serializer entities@4.5.0 OK for: dom-serializer@2.0.0 want: ^4.2.0
+126 silly reify moves {}
+127 http cache entities@https://registry.npmjs.org/entities/-/entities-9.0.0.tgz 0ms (cache hit)
+128 http cache nth-check@https://registry.npmjs.org/nth-check/-/nth-check-3.0.1.tgz 0ms (cache hit)
+129 http cache dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-3.2.0.tgz 0ms (cache hit)
+130 http cache domhandler@https://registry.npmjs.org/domhandler/-/domhandler-6.0.1.tgz 0ms (cache hit)
+131 http cache domutils@https://registry.npmjs.org/domutils/-/domutils-4.1.2.tgz 0ms (cache hit)
+132 http cache domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-3.0.0.tgz 0ms (cache hit)
+133 http cache boolbase@https://registry.npmjs.org/boolbase/-/boolbase-2.0.0.tgz 0ms (cache hit)
+134 http cache uhyphen@https://registry.npmjs.org/uhyphen/-/uhyphen-0.2.0.tgz 0ms (cache hit)
+135 http cache css-what@https://registry.npmjs.org/css-what/-/css-what-8.1.0.tgz 0ms (cache hit)
+136 http cache html-escaper@https://registry.npmjs.org/html-escaper/-/html-escaper-3.0.3.tgz 0ms (cache hit)
+137 http cache htmlparser2@https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz 0ms (cache hit)
+138 http cache cssomnom@https://registry.npmjs.org/cssomnom/-/cssomnom-0.1.12.tgz 0ms (cache hit)
+139 http cache domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 0ms (cache hit)
+140 http cache css-select@https://registry.npmjs.org/css-select/-/css-select-7.0.0.tgz 0ms (cache hit)
+141 http cache dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 0ms (cache hit)
+142 http cache fake-indexeddb@https://registry.npmjs.org/fake-indexeddb/-/fake-indexeddb-6.2.9.tgz 0ms (cache hit)
+143 http cache entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 0ms (cache hit)
+144 http cache linkedom@https://registry.npmjs.org/linkedom/-/linkedom-0.18.15.tgz 0ms (cache hit)
+145 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-9.0.0.tgz. Extracting by manifest.
+146 silly tarball no local data for nth-check@https://registry.npmjs.org/nth-check/-/nth-check-3.0.1.tgz. Extracting by manifest.
+147 silly tarball no local data for dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-3.2.0.tgz. Extracting by manifest.
+148 silly tarball no local data for domhandler@https://registry.npmjs.org/domhandler/-/domhandler-6.0.1.tgz. Extracting by manifest.
+149 silly tarball no local data for domutils@https://registry.npmjs.org/domutils/-/domutils-4.1.2.tgz. Extracting by manifest.
+150 http cache domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 0ms (cache hit)
+151 http cache entities@https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 0ms (cache hit)
+152 silly tarball no local data for domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-3.0.0.tgz. Extracting by manifest.
+153 http cache domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 0ms (cache hit)
+154 silly tarball no local data for boolbase@https://registry.npmjs.org/boolbase/-/boolbase-2.0.0.tgz. Extracting by manifest.
+155 silly tarball no local data for uhyphen@https://registry.npmjs.org/uhyphen/-/uhyphen-0.2.0.tgz. Extracting by manifest.
+156 silly tarball no local data for css-what@https://registry.npmjs.org/css-what/-/css-what-8.1.0.tgz. Extracting by manifest.
+157 silly tarball no local data for html-escaper@https://registry.npmjs.org/html-escaper/-/html-escaper-3.0.3.tgz. Extracting by manifest.
+158 silly tarball no local data for htmlparser2@https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz. Extracting by manifest.
+159 silly tarball no local data for cssomnom@https://registry.npmjs.org/cssomnom/-/cssomnom-0.1.12.tgz. Extracting by manifest.
+160 silly tarball no local data for domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz. Extracting by manifest.
+161 silly tarball no local data for css-select@https://registry.npmjs.org/css-select/-/css-select-7.0.0.tgz. Extracting by manifest.
+162 silly tarball no local data for dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz. Extracting by manifest.
+163 silly tarball no local data for fake-indexeddb@https://registry.npmjs.org/fake-indexeddb/-/fake-indexeddb-6.2.9.tgz. Extracting by manifest.
+164 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz. Extracting by manifest.
+165 silly tarball no local data for linkedom@https://registry.npmjs.org/linkedom/-/linkedom-0.18.15.tgz. Extracting by manifest.
+166 silly tarball no local data for domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz. Extracting by manifest.
+167 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-7.0.1.tgz. Extracting by manifest.
+168 silly tarball no local data for domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz. Extracting by manifest.
+169 http fetch GET 200 https://registry.npmjs.org/domelementtype/-/domelementtype-3.0.0.tgz 129ms (cache miss)
+170 http fetch GET 200 https://registry.npmjs.org/uhyphen/-/uhyphen-0.2.0.tgz 168ms (cache miss)
+171 http fetch GET 200 https://registry.npmjs.org/domhandler/-/domhandler-6.0.1.tgz 183ms (cache miss)
+172 http fetch GET 200 https://registry.npmjs.org/dom-serializer/-/dom-serializer-3.2.0.tgz 200ms (cache miss)
+173 http fetch GET 200 https://registry.npmjs.org/nth-check/-/nth-check-3.0.1.tgz 230ms (cache miss)
+174 http fetch GET 200 https://registry.npmjs.org/css-what/-/css-what-8.1.0.tgz 271ms (cache miss)
+175 http fetch GET 200 https://registry.npmjs.org/boolbase/-/boolbase-2.0.0.tgz 431ms (cache miss)
+176 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-9.0.0.tgz 517ms (cache miss)
+177 http fetch GET 200 https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 510ms (cache miss)
+178 http fetch GET 200 https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 523ms (cache miss)
+179 http fetch GET 200 https://registry.npmjs.org/domutils/-/domutils-4.1.2.tgz 703ms (cache miss)
+180 http fetch GET 200 https://registry.npmjs.org/html-escaper/-/html-escaper-3.0.3.tgz 791ms (cache miss)
+181 http fetch GET 200 https://registry.npmjs.org/htmlparser2/-/htmlparser2-10.1.0.tgz 826ms (cache miss)
+182 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 879ms (cache miss)
+183 http fetch GET 200 https://registry.npmjs.org/cssomnom/-/cssomnom-0.1.12.tgz 935ms (cache miss)
+184 http fetch GET 200 https://registry.npmjs.org/fake-indexeddb/-/fake-indexeddb-6.2.9.tgz 993ms (cache miss)
+185 http fetch GET 200 https://registry.npmjs.org/css-select/-/css-select-7.0.0.tgz 1011ms (cache miss)
+186 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-7.0.1.tgz 1134ms (cache miss)
+187 http fetch GET 200 https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 1516ms (cache miss)
+188 http fetch GET 200 https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 1541ms (cache miss)
+189 http fetch GET 200 https://registry.npmjs.org/linkedom/-/linkedom-0.18.15.tgz 2196ms (cache miss)
+190 silly ADD node_modules/entities
+191 silly ADD node_modules/dom-serializer
+192 silly ADD node_modules/domelementtype
+193 silly ADD node_modules/nth-check
+194 silly ADD node_modules/domutils
+195 silly ADD node_modules/domhandler
+196 silly ADD node_modules/css-what
+197 silly ADD node_modules/boolbase
+198 silly ADD node_modules/uhyphen
+199 silly ADD node_modules/htmlparser2
+200 silly ADD node_modules/htmlparser2/node_modules/dom-serializer
+201 silly ADD node_modules/htmlparser2/node_modules/dom-serializer/node_modules/entities
+202 silly ADD node_modules/htmlparser2/node_modules/entities
+203 silly ADD node_modules/htmlparser2/node_modules/domutils
+204 silly ADD node_modules/htmlparser2/node_modules/domhandler
+205 silly ADD node_modules/htmlparser2/node_modules/domelementtype
+206 silly ADD node_modules/html-escaper
+207 silly ADD node_modules/cssomnom
+208 silly ADD node_modules/css-select
+209 silly ADD node_modules/linkedom
+210 silly ADD node_modules/fake-indexeddb
+211 verbose cwd C:\Users\Brayan\OneDrive\Escritorio\Proyect3D\mavi-web
+212 verbose os Windows_NT 10.0.26300
+213 verbose node v24.11.1
+214 verbose npm  v11.6.2
+215 verbose exit 0
+216 info ok
